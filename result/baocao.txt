@@ -1,0 +1,8 @@
+BAO CAO THONG KE SINH VIEN
+So luong sinh vien: 5
+Danh sach sinh vien:
+SV01 Nguyen Van A CNTT1
+SV02 Nguyen Van B CNTT1
+SV03 Nguyen Van C CNTT1
+SV04 Nguyen Van D CNTT1
+SV05 Nguyen Van E CNTT1
